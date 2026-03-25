@@ -1,51 +1,126 @@
-# Make It Short
+# 📌 URL Shortener (PHP)
 
-[![MIT License](https://img.shields.io/pypi/l/pyzipcode-cli.svg)](http://amarlearning.mit-license.org/)
-
-> Web application that will help you in shortening your URL by which you can get a more precise version of your URL at ease.
-
-### Screenshots
-
-![url-shortener](assets/images/screenshot.png)
+A simple and efficient **URL Shortener Web Application** built using PHP and MySQL. This project allows users to convert long URLs into short, manageable links and redirect seamlessly.
 
 ---
 
-### How to install?
+## 🚀 Features
 
-1. Create a MySQL database
-
-2. Connect to your database and execute the SQL statements contained in the file **database/urls.sql**
-
-3. Edit the **config.php** file
-
-4. Upload files to your server
-
-5. That's it!
-
-## Contributing
-
-Pull requests are always welcome so don't hesitate to create one.
-
-### Code Style
-
-The code is formatted according to the [PSR-2](http://www.php-fig.org/psr/psr-2/) standard. Please follow this standard when contributing.
-
-## Contributors
-
-Here is the list of [contributors](https://github.com/urls/url-shortener/graphs/contributors).
-
-## Issues
-
-You can report the bugs at the [issue tracker](https://github.com/urls/url-shortener/issues)
-
-**OR**
-
-You can [tweet me](https://twitter.com/iamarpandey) if you can't get it to work. In fact, you should tweet me anyway.
+* 🔗 Shorten long URLs into compact links
+* ⚡ Fast redirection to original URLs
+* 🗂️ Store and manage URLs using a database
+* 🔒 Basic validation for input URLs
+* 📊 (Optional Upgrade) Track number of clicks
+* 🎯 Clean and minimal UI
 
 ---
 
-## License
+## 🛠️ Tech Stack
 
-Built with ♥ by Amar Prakash Pandey ([@amarlearning](http://github.com/amarlearning)) under [MIT License](http://amarlearning.mit-license.org/)
+* **Frontend:** HTML, CSS
+* **Backend:** PHP
+* **Database:** MySQL
+* **Server:** Apache (XAMPP / WAMP)
 
-You can find a copy of the License at [http://amarlearning.mit-license.org/](http://amarlearning.mit-license.org/)
+---
+
+## 📂 Project Structure
+
+```bash
+url-shortener-php/
+│── index.php          # Main UI
+│── shorten.php        # URL shortening logic
+│── redirect.php       # Handles redirection
+│── config.php         # Database connection
+│── assets/            # CSS / static files
+│── database.sql       # Database schema
+```
+
+---
+
+## ⚙️ Installation & Setup
+
+### 1️⃣ Clone the Repository
+
+```bash
+git clone https://github.com/YOUR-USERNAME/url-shortener-php.git
+cd url-shortener-php
+```
+
+### 2️⃣ Setup Database
+
+* Open **phpMyAdmin**
+* Create a database (e.g., `url_shortener`)
+* Import `database.sql`
+
+---
+
+### 3️⃣ Configure Database Connection
+
+Edit `config.php`:
+
+```php
+$host = "localhost";
+$user = "root";
+$password = "";
+$database = "url_shortener";
+```
+
+---
+
+### 4️⃣ Run the Project
+
+* Move project folder to:
+
+  ```
+  htdocs (XAMPP) / www (WAMP)
+  ```
+* Start Apache & MySQL
+* Open in browser:
+
+  ```
+  http://localhost/url-shortener-php
+  ```
+
+---
+
+## 📸 Screenshots
+
+*(Add screenshots here for better presentation)*
+
+---
+
+## 📈 Future Enhancements
+
+* 📊 Click analytics dashboard
+* 🔐 User authentication (login/signup)
+* 🌐 Custom short URLs
+* ☁️ Deploy on AWS / Vercel
+* 📱 Responsive UI improvements
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome! Feel free to fork this repo and submit a pull request.
+
+---
+
+## 📄 License
+
+This project is open-source and available under the MIT License.
+
+---
+
+## 👩‍💻 Author
+
+**Zubeda Yasmeen**
+
+* GitHub: [https://github.com/zubaida-yasmeen](https://github.com/zubaida-yasmeen)
+---
+
+## ⭐ If you like this project
+
+Give it a star ⭐ and share it!
+
+---
